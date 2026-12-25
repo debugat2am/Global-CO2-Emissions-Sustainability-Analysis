@@ -35,6 +35,7 @@ The dashboard covers real countries only, from 1950 onwards. Its 2023 total is a
 | `charts/` | Charts saved by the notebook |
 | `Dashboards.pbix` | Power BI dashboard |
 | `clean2.xlsx` | Reduced dataset used by the dashboard |
+| `CO2_Emissions_Report_Corrected.pdf` | Dashboard report (also available as `.docx`) |
 
 ## How to run
 
