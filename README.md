@@ -24,6 +24,8 @@ Who emits the most CO₂, how that has changed since 1750, and whether economies
 | `Dashboards.pbix` | Power BI dashboard |
 | `clean2.xlsx` | Reduced dataset used by the dashboard |
 
+> **Note:** the Power BI dashboard is being corrected. It currently adds aggregates such as World and Asia to the country figures, so its totals are too high. Use the notebook's figures until it is updated.
+
 ## How to run
 
 ```bash
