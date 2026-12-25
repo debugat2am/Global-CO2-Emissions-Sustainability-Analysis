@@ -14,6 +14,18 @@ Who emits the most CO₂, how that has changed since 1750, and whether economies
 ![Top 10 emitters](charts/top10_emitters.png)
 ![Emissions by continent](charts/continents.png)
 
+## Power BI dashboard
+
+![Trend Analysis page](Trend_Analysis.png)
+
+*Trend Analysis: total CO₂ emissions and population of all countries by year, from 1950.*
+
+![Country-Wise Comparison page](Country_Wise_Comparison.png)
+
+*Country-Wise Comparison: each country's emissions, population and share of the total, for one year at a time (2023 shown).*
+
+The dashboard covers real countries only, from 1950 onwards. Its 2023 total is about 36,667 Mt, below the World total of 37,792 Mt, mainly because it leaves out international aviation and shipping. This is why China is 32.5% in the dashboard but 31.5% of the World total.
+
 ## Files
 
 | File | Contents |
@@ -23,8 +35,6 @@ Who emits the most CO₂, how that has changed since 1750, and whether economies
 | `charts/` | Charts saved by the notebook |
 | `Dashboards.pbix` | Power BI dashboard |
 | `clean2.xlsx` | Reduced dataset used by the dashboard |
-
-> **Note:** the Power BI dashboard is being corrected. It currently adds aggregates such as World and Asia to the country figures, so its totals are too high. Use the notebook's figures until it is updated.
 
 ## How to run
 
